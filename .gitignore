@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Lokalni metapodaci i privremene datoteke
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+coverage/
+*.log
